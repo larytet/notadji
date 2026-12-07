@@ -1,6 +1,18 @@
 # notadji
 
-Open, low-latency digital video link for drones: requirements, trade studies and reference material.
+**Open, low-latency digital video link for drones (FPV and beyond): specification, RTL, firmware and reference models, all in one open repository.**
+
+notadji is an attempt to design a drone video link in the open, from requirements to simulated modules. It contains:
+
+- a written and audited specification: requirements, link budget, trade studies, and a claim audit that separates proven results from estimates;
+- 33 modules with design specs, test plans and passing tests: RTL in SystemVerilog (Verilator, cocotb), firmware and reference models in Python and C;
+- scripts that regenerate every derived number, the traceability matrix and a single PDF of the spec.
+
+Keywords: FPV, drone video link, low latency, digital video, OFDM, SystemVerilog, Verilator, cocotb, open hardware.
+
+**Maturity: research and simulation stage.** Nothing has run on real hardware yet; see [Status](#status) for exactly what is and is not done. Contributions and review are welcome, a good place to start is the open results in `design/README.md`.
+
+## Contents
 
 - `spec/` - requirements and design documents (Markdown, convertible to one PDF)
 - `scripts/fetch_refs.sh`, `scripts/fetch_orgs.sh` - download reference open-source projects (372 repos, about 14 GB) into `reference/`; not committed, see `reference/MANIFEST.tsv` (pinned commits) and `reference/SKIPPED_LARGE.tsv`
